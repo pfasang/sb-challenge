@@ -14,7 +14,9 @@
     "format": "prettier --write --experimental-cli src/"
   },
   "dependencies": {
-    "vue": "^3.5.26"
+    "@mdi/font": "^7.4.47",
+    "vue": "^3.5.26",
+    "vuetify": "^3.11.7"
   },
   "devDependencies": {
     "@tsconfig/node24": "^24.0.4",
@@ -32,10 +34,11 @@
     "jsdom": "^27.4.0",
     "npm-run-all2": "^8.0.4",
     "prettier": "3.8.1",
+    "resize-observer-polyfill": "^1.5.1",
     "typescript": "~5.9.3",
     "vite": "^7.3.1",
     "vite-plugin-vue-devtools": "^8.0.5",
-    "vitest": "^4.0.17",
+    "vitest": "^4.0.18",
     "vue-tsc": "^3.2.2"
   },
   "engines": {

@@ -3,7 +3,6 @@ import { ref, computed } from 'vue'
 import SearchForm from '@/components/SearchForm.vue'
 import ResultsList from '@/components/ResultsList.vue'
 import journeyData from '@/assets/journeys.json'
-import trainImage from '@/assets/train.jpg'
 import type { SearchFormData } from '@/types'
 
 const searchCriteria = ref({
@@ -60,13 +59,7 @@ const hasSearched = computed(() => {
 <template>
   <v-app>
     <v-main>
-      <v-img
-        class="bg-green-lighten-1 mb-2 d-flex align-center justify-center"
-        :src="trainImage"
-        cover
-      >
-        <SearchForm @submit="handleSearch" />
-      </v-img>
+      <SearchForm @submit="handleSearch" />
       <v-container>
         <div v-if="hasSearched">
           <ResultsList :journeys="filteredJourneys" />
